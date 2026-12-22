@@ -22,6 +22,7 @@ ol { margin:0 0 .8rem; padding-left:1.4rem; } li { margin-bottom:.3rem; }
 .fig { position:relative; border:1px solid var(--line); margin:.6rem 0 .3rem; background:#fff; }
 .fig img { display:block; width:100%; height:auto; }
 .box { position:absolute; border:3px solid #e11d48; }
+.fig a { display:block; }
 .cap { font-size:.87rem; color:var(--muted); margin:0 0 .5rem; }
 .note { border-left:3px solid var(--accent); padding:.1rem 0 .1rem .8rem; margin:.8rem 0; }
 .scroll { overflow-x:auto; }
@@ -35,13 +36,13 @@ b.r { color:var(--red); } b.b { color:var(--blue); }
 <body>
 <main>
 <h1>Cài và dùng Claude trong VS Code</h1>
-<p class="sub">Mất khoảng 10 phút. Hãy làm lúc Duy đang online, vì ở bước 4 bạn cần Duy trả lời ngay.</p>
+<p class="sub">Mất khoảng 10 phút. Chạm vào ảnh để xem bản lớn. Hãy làm lúc Duy đang online, vì ở bước 4 bạn cần Duy trả lời ngay.</p>
 
 <section><h2><span>1</span>Cài Visual Studio Code</h2>
 <ol><li>Mở trang <b>code.visualstudio.com/download</b></li>
 <li>Bấm nút <b>Download</b> đúng với máy của bạn: Windows hoặc macOS.</li>
 <li>Mở file vừa tải về, cài như phần mềm bình thường, rồi mở Visual Studio Code lên.</li></ol>
-<div class="fig"><img loading="lazy" alt="Trang tải Visual Studio Code với hai nút Download cho Windows và macOS được khoanh đỏ" src="img/1-download.png"><div class="box" style="left:18.6%;top:51.5%;width:18.4%;height:9%"></div><div class="box" style="left:41%;top:51.5%;width:18%;height:9%"></div></div>
+<div class="fig"><a href="img/1-download.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Trang tải Visual Studio Code với hai nút Download cho Windows và macOS được khoanh đỏ" src="img/1-download.png"></a><div class="box" style="left:18.6%;top:51.5%;width:18.4%;height:9%"></div><div class="box" style="left:41%;top:51.5%;width:18%;height:9%"></div></div>
 <p class="cap">Trang tải về. Chọn một trong hai nút được khoanh đỏ.</p></section>
 
 <section><h2><span>2</span>Cài tiện ích Claude Code</h2>
@@ -49,18 +50,18 @@ b.r { color:var(--red); } b.b { color:var(--blue); }
 <li>Gõ <code>Claude Code</code> vào ô tìm kiếm.</li>
 <li>Chọn đúng dòng đầu tiên: tên <b>Claude Code</b>, nhà phát hành <b>Anthropic</b> (có dấu tích xanh). Các dòng khác là của người khác làm, đừng cài.</li>
 <li>Bấm <b>Install</b> và đợi cài xong.</li></ol>
-<div class="fig"><img loading="lazy" alt="Ô tìm kiếm tiện ích trong VS Code, dòng Claude Code của Anthropic được khoanh đỏ" src="img/2-extension.png"><div class="box" style="left:5%;top:17.5%;width:24%;height:9.5%"></div></div>
+<div class="fig"><a href="img/2-extension.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Ô tìm kiếm tiện ích trong VS Code, dòng Claude Code của Anthropic được khoanh đỏ" src="img/2-extension.png"></a><div class="box" style="left:5%;top:17.5%;width:24%;height:9.5%"></div></div>
 <p class="cap">Kết quả đúng là dòng được khoanh đỏ.</p></section>
 
 <section><h2><span>3</span>Mở Claude</h2>
 <ol><li>Mở một file bất kỳ (hoặc tạo file mới: File → New File).</li>
 <li>Bấm biểu tượng ngôi sao màu cam ở góc trên bên phải.</li></ol>
-<div class="fig"><img loading="lazy" alt="Cửa sổ VS Code, biểu tượng Claude màu cam ở góc trên bên phải được khoanh đỏ" src="img/3-icon.png"></div>
+<div class="fig"><a href="img/3-icon.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Cửa sổ VS Code, biểu tượng Claude màu cam ở góc trên bên phải được khoanh đỏ" src="img/3-icon.png"></a></div>
 <p class="cap">Biểu tượng Claude được khoanh đỏ. Nếu không thấy: bấm <kbd>Ctrl+Shift+P</kbd> (Mac: <kbd>Cmd+Shift+P</kbd>), gõ <code>Claude Code</code>, chọn <b>Open in Side Bar</b>.</p></section>
 
 <section><h2><span>4</span>Đăng nhập</h2>
 <ol><li>Bấm nút <b>Claude.ai Subscription</b>.</li></ol>
-<div class="fig"><img loading="lazy" alt="Màn hình đăng nhập của Claude Code, nút Claude.ai Subscription được khoanh đỏ" src="img/4-signin.png"></div>
+<div class="fig"><a href="img/4-signin.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Màn hình đăng nhập của Claude Code, nút Claude.ai Subscription được khoanh đỏ" src="img/4-signin.png"></a></div>
 <p class="cap">Màn hình chọn cách đăng nhập.</p></section>
 
 <section>
@@ -69,7 +70,7 @@ b.r { color:var(--red); } b.b { color:var(--blue); }
 <li>Dán đường link đó gửi cho Duy.</li>
 <li>Đợi Duy gửi lại một <b>mã</b>. Mã khá dài và có dấu <code>#</code> ở giữa; hãy copy toàn bộ.</li>
 <li>Dán mã vào <b class="b">ô khoanh xanh</b>, rồi bấm <b>Continue</b>.</li></ol>
-<div class="fig"><img loading="lazy" alt="Màn hình Continue in browser: ô đường link khoanh đỏ, ô dán mã khoanh xanh" src="img/5-code.png"></div>
+<div class="fig"><a href="img/5-code.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Màn hình Continue in browser: ô đường link khoanh đỏ, ô dán mã khoanh xanh" src="img/5-code.png"></a></div>
 <p class="cap">Ô đỏ: đường link cần gửi đi (trong ảnh đã làm mờ). Ô xanh: nơi dán mã nhận về.</p>
 <p class="note">Trong lúc chờ mã, đừng tắt VS Code và đừng bấm <b>Back</b> hay đăng nhập lại. Nếu lỡ bấm, link cũ hết hiệu lực: hãy copy link mới và gửi lại.</p></section>
 

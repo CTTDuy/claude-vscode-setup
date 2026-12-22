@@ -1,91 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cài Claude trong VS Code</title>
-<meta name="robots" content="noindex">
-<meta name="description" content="Hướng dẫn từng bước, có hình, để cài Visual Studio Code và tiện ích Claude Code.">
-<style>
-:root { --bg:#fbfaf7; --fg:#1c1b19; --muted:#5d5a55; --rule:#1c1b19; --line:#c9c5bd; --accent:#a8481f; --code:#eeebe4; --red:#e11d48; --blue:#2563eb; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#171614; --fg:#ece9e3; --muted:#a9a59d; --rule:#ece9e3; --line:#45423d; --accent:#e58a5c; --code:#2a2825; --red:#fb7185; --blue:#7aa2ff; color-scheme: dark } }
-:root[data-theme="dark"] { --bg:#171614; --fg:#ece9e3; --muted:#a9a59d; --rule:#ece9e3; --line:#45423d; --accent:#e58a5c; --code:#2a2825; --red:#fb7185; --blue:#7aa2ff; color-scheme: dark }
-* { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 "Helvetica Neue", Arial, sans-serif; }
-main { max-width: 46rem; margin: 0 auto; padding-block: 2rem 4rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-h1 { font:700 clamp(1.7rem, 6vw, 2.3rem)/1.2 Georgia, "Times New Roman", serif; margin:0 0 .4rem; text-wrap: balance; }
-.sub { color:var(--muted); margin:0 0 2rem; padding-bottom:1rem; border-bottom:2px solid var(--rule); }
-h2 { font:700 1.3rem/1.3 Georgia, "Times New Roman", serif; margin:0 0 .5rem; text-wrap: balance; }
-h2 span { color:var(--accent); margin-right:.5rem; }
-section { margin-bottom:2.2rem; }
-ol { margin:0 0 .8rem; padding-left:1.4rem; } li { margin-bottom:.3rem; }
-.fig { position:relative; border:1px solid var(--line); margin:.6rem 0 .3rem; background:#fff; }
-.fig img { display:block; width:100%; height:auto; }
-.box { position:absolute; border:3px solid #e11d48; }
-.fig a { display:block; }
-.cap { font-size:.87rem; color:var(--muted); margin:0 0 .5rem; }
-.note { border-left:3px solid var(--accent); padding:.1rem 0 .1rem .8rem; margin:.8rem 0; }
-.scroll { overflow-x:auto; }
-table { border-collapse:collapse; width:100%; font-size:.95rem; min-width:26rem; }
-td, th { border-bottom:1px solid var(--line); padding:.5rem .8rem .5rem 0; text-align:left; vertical-align:top; }
-th { border-bottom:2px solid var(--rule); }
-code, kbd { font:.9em ui-monospace, Menlo, Consolas, monospace; background:var(--code); padding:0 .25em; }
-b.r { color:var(--red); } b.b { color:var(--blue); }
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cài Claude Code trong VS Code</title>
+<link rel="canonical" href="https://cttduy.github.io/blog/cai-claude-code-trong-vs-code/">
+<meta http-equiv="refresh" content="0; url=https://cttduy.github.io/blog/cai-claude-code-trong-vs-code/">
+<script>location.replace("https://cttduy.github.io/blog/cai-claude-code-trong-vs-code/");</script>
 </head>
-<body>
-<main>
-<h1>Cài và dùng Claude trong VS Code</h1>
-<p class="sub">Mất khoảng 10 phút. Chạm vào ảnh để xem bản lớn. Hãy làm lúc Duy đang online, vì ở bước 4 bạn cần Duy trả lời ngay.</p>
-
-<section><h2><span>1</span>Cài Visual Studio Code</h2>
-<ol><li>Mở trang <b>code.visualstudio.com/download</b></li>
-<li>Bấm nút <b>Download</b> đúng với máy của bạn: Windows hoặc macOS.</li>
-<li>Mở file vừa tải về, cài như phần mềm bình thường, rồi mở Visual Studio Code lên.</li></ol>
-<div class="fig"><a href="img/1-download.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Trang tải Visual Studio Code với hai nút Download cho Windows và macOS được khoanh đỏ" src="img/1-download.png"></a><div class="box" style="left:18.6%;top:51.5%;width:18.4%;height:9%"></div><div class="box" style="left:41%;top:51.5%;width:18%;height:9%"></div></div>
-<p class="cap">Trang tải về. Chọn một trong hai nút được khoanh đỏ.</p></section>
-
-<section><h2><span>2</span>Cài tiện ích Claude Code</h2>
-<ol><li>Ở cột bên trái, bấm biểu tượng bốn ô vuông (Extensions).</li>
-<li>Gõ <code>Claude Code</code> vào ô tìm kiếm.</li>
-<li>Chọn đúng dòng đầu tiên: tên <b>Claude Code</b>, nhà phát hành <b>Anthropic</b> (có dấu tích xanh). Các dòng khác là của người khác làm, đừng cài.</li>
-<li>Bấm <b>Install</b> và đợi cài xong.</li></ol>
-<div class="fig"><a href="img/2-extension.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Ô tìm kiếm tiện ích trong VS Code, dòng Claude Code của Anthropic được khoanh đỏ" src="img/2-extension.png"></a><div class="box" style="left:5%;top:17.5%;width:24%;height:9.5%"></div></div>
-<p class="cap">Kết quả đúng là dòng được khoanh đỏ.</p></section>
-
-<section><h2><span>3</span>Mở Claude</h2>
-<ol><li>Mở một file bất kỳ (hoặc tạo file mới: File → New File).</li>
-<li>Bấm biểu tượng ngôi sao màu cam ở góc trên bên phải.</li></ol>
-<div class="fig"><a href="img/3-icon.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Cửa sổ VS Code, biểu tượng Claude màu cam ở góc trên bên phải được khoanh đỏ" src="img/3-icon.png"></a></div>
-<p class="cap">Biểu tượng Claude được khoanh đỏ. Nếu không thấy: bấm <kbd>Ctrl+Shift+P</kbd> (Mac: <kbd>Cmd+Shift+P</kbd>), gõ <code>Claude Code</code>, chọn <b>Open in Side Bar</b>.</p></section>
-
-<section><h2><span>4</span>Đăng nhập</h2>
-<ol><li>Bấm nút <b>Claude.ai Subscription</b>.</li></ol>
-<div class="fig"><a href="img/4-signin.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Màn hình đăng nhập của Claude Code, nút Claude.ai Subscription được khoanh đỏ" src="img/4-signin.png"></a></div>
-<p class="cap">Màn hình chọn cách đăng nhập.</p></section>
-
-<section>
-<ol start="2"><li>Trình duyệt có thể tự bật lên một trang của Claude. <b>Đừng đăng nhập ở đó</b>, cứ đóng tab lại và quay về VS Code.</li>
-<li>Trong VS Code hiện màn hình <b>Continue in browser</b>. Bấm nút copy ở cuối <b class="r">ô khoanh đỏ</b> để chép đường link.</li>
-<li>Dán đường link đó gửi cho Duy.</li>
-<li>Đợi Duy gửi lại một <b>mã</b>. Mã khá dài và có dấu <code>#</code> ở giữa; hãy copy toàn bộ.</li>
-<li>Dán mã vào <b class="b">ô khoanh xanh</b>, rồi bấm <b>Continue</b>.</li></ol>
-<div class="fig"><a href="img/5-code.png" target="_blank" rel="noopener" title="Mở ảnh lớn"><img loading="lazy" alt="Màn hình Continue in browser: ô đường link khoanh đỏ, ô dán mã khoanh xanh" src="img/5-code.png"></a></div>
-<p class="cap">Ô đỏ: đường link cần gửi đi (trong ảnh đã làm mờ). Ô xanh: nơi dán mã nhận về.</p>
-<p class="note">Trong lúc chờ mã, đừng tắt VS Code và đừng bấm <b>Back</b> hay đăng nhập lại. Nếu lỡ bấm, link cũ hết hiệu lực: hãy copy link mới và gửi lại.</p></section>
-
-<section><h2><span>5</span>Bắt đầu dùng</h2>
-<ol><li>Bấm File → Open Folder, chọn thư mục bạn muốn làm việc.</li>
-<li>Gõ câu hỏi hoặc yêu cầu vào ô chat của Claude rồi nhấn Enter.</li>
-<li>Khi Claude xin phép sửa file hay chạy lệnh, hãy đọc rồi mới bấm đồng ý hoặc từ chối.</li></ol>
-<p>Khi không dùng nữa: gõ <code>/</code> trong ô chat và chọn <b>Sign out</b>.</p></section>
-
-<section><h2>Nếu gặp lỗi</h2>
-<div class="scroll"><table><tr><th>Hiện tượng</th><th>Cách xử lý</th></tr>
-<tr><td>Không thấy biểu tượng Claude</td><td>Cập nhật VS Code lên bản mới nhất (cần từ 1.94 trở lên), tắt đi mở lại.</td></tr>
-<tr><td>Dán mã báo sai</td><td>Kiểm tra đã copy đủ cả mã, gồm dấu <code>#</code> ở giữa. Nếu vẫn sai, làm lại bước 4 và gửi link mới.</td></tr>
-<tr><td>Lỡ dán đường link vào ô mã</td><td>Ô đó chỉ nhận mã do Duy gửi lại, không nhận đường link.</td></tr>
-<tr><td>Không thấy màn hình Continue in browser</td><td>Đóng khung Claude, mở lại bằng biểu tượng ngôi sao cam và bấm Claude.ai Subscription lần nữa.</td></tr></table></div></section>
-</main>
-</body>
+<body><p>Hướng dẫn đã chuyển sang <a href="https://cttduy.github.io/blog/cai-claude-code-trong-vs-code/">https://cttduy.github.io/blog/cai-claude-code-trong-vs-code/</a>.</p></body>
 </html>
